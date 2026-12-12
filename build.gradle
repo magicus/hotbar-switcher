@@ -15,6 +15,11 @@ ext.fabric_api_version = project.fabric_api_version.tokenize('+')[0]
 
 loom {
     clientOnlyMinecraftJar()
+    runs {
+        client {
+            programArguments.add('--offlineDeveloperMode')
+        }
+    }
 }
 
 processResources {
